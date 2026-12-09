@@ -2,7 +2,7 @@
 <rss xmlns:pj="https://schema.prisjakt.nu/ns/1.0" xmlns:g="http://base.google.com/ns/1.0" version="3.0">
   <channel>
     <title>SimEdge – Prisjakt produktfeed</title>
-    <description>Daterad produktfeed från Shopify-respons 2026-12-07T07:10:53.059Z.</description>
+    <description>Daterad produktfeed från Shopify-respons 2026-12-09T10:29:10.821Z.</description>
     <link>https://simedge.se</link>
     <item>
       <g:id>shopify-variant-52700043018568</g:id>
@@ -1518,7 +1518,7 @@
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/QR70_3.webp?v=1775678697</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/QR70_2.webp?v=1775678700</g:additional_image_link>
       <g:price>685.00 SEK</g:price>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Simagic</g:brand>
       <g:item_group_id>shopify-product-10002735366472</g:item_group_id>
@@ -1887,7 +1887,7 @@
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/P1000png_4_1.webp?v=1776029543</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/P1000png_7_1.webp?v=1776029543</g:additional_image_link>
       <g:price>7890.00 SEK</g:price>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Simagic</g:brand>
       <g:item_group_id>shopify-product-10003440206152</g:item_group_id>
@@ -1915,7 +1915,7 @@
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/P1000png_4_1.webp?v=1776029543</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/P1000png_7_1.webp?v=1776029543</g:additional_image_link>
       <g:price>5890.00 SEK</g:price>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Simagic</g:brand>
       <g:item_group_id>shopify-product-10003440206152</g:item_group_id>
@@ -1991,7 +1991,7 @@
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/simagic-p2000-hydraulic-brake-system-close-up.webp?v=1786484032</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/simagic-p2000-pedal-set-mounted-front-view.webp?v=1786484032</g:additional_image_link>
       <g:price>9490.00 SEK</g:price>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Simagic</g:brand>
       <g:item_group_id>shopify-product-10003552600392</g:item_group_id>
@@ -2091,7 +2091,7 @@
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/NeoX-330RFront.png?v=1775771155</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/NeoX-330R-Back.png?v=1775771165</g:additional_image_link>
       <g:price>3475.00 SEK</g:price>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Simagic</g:brand>
       <g:item_group_id>shopify-product-10003602932040</g:item_group_id>
@@ -2441,7 +2441,7 @@
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/3_2_3b90797e-842f-453e-b155-41a684f247b4.webp?v=1775904346</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/2_1_fbcc133c-010a-43b2-9d22-b2b564ac025f.webp?v=1775904352</g:additional_image_link>
       <g:price>780.00 SEK</g:price>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Simagic</g:brand>
       <g:item_group_id>shopify-product-10009852838216</g:item_group_id>
@@ -8401,7 +8401,7 @@
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/simagic-tb-neo-modular-elastomer-kit-16x9.webp?v=1788871734</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/simagic-tb-neo-elastomer-tuning-16x9.webp?v=1788871734</g:additional_image_link>
       <g:price>1995.00 SEK</g:price>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Simagic</g:brand>
       <g:item_group_id>shopify-product-10273162330440</g:item_group_id>
@@ -8446,7 +8446,7 @@
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/simagic-p-hpr-haptikmodul-monteringssida.webp?v=1788891726</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/simagic-p-hpr-haptikmoduler-monterade-pa-pedaler.webp?v=1788891726</g:additional_image_link>
       <g:price>695.00 SEK</g:price>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Simagic</g:brand>
       <g:item_group_id>shopify-product-10273259749704</g:item_group_id>
@@ -8588,7 +8588,7 @@
       <g:link>https://simedge.se/products/simagic-p2000-haptic-bracket?variant=54065303388488</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/simagic-p2000-haptic-bracket-1.webp?v=1789425930</g:image_link>
       <g:price>229.00 SEK</g:price>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Simagic</g:brand>
       <g:item_group_id>shopify-product-10281001189704</g:item_group_id>
@@ -8647,7 +8647,7 @@
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/simagic-p2000-haptic-control-box-p2000-hcb-2.webp?v=1789425931</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/simagic-p2000-haptic-control-box-p2000-hcb-3.webp?v=1789425931</g:additional_image_link>
       <g:price>429.00 SEK</g:price>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Simagic</g:brand>
       <g:item_group_id>shopify-product-10281001320776</g:item_group_id>
@@ -8840,7 +8840,7 @@
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/simagic-aston-martin-valkyrie-carbon-controls.webp?v=1792705363</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/simagic-aston-martin-valkyrie-display-detail.webp?v=1792705370</g:additional_image_link>
       <g:price>11149.00 SEK</g:price>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Simagic</g:brand>
       <g:item_group_id>shopify-product-10365965074760</g:item_group_id>
