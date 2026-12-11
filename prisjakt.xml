@@ -2,7 +2,7 @@
 <rss xmlns:pj="https://schema.prisjakt.nu/ns/1.0" xmlns:g="http://base.google.com/ns/1.0" version="3.0">
   <channel>
     <title>SimEdge – Prisjakt produktfeed</title>
-    <description>Daterad produktfeed från Shopify-respons 2026-12-09T10:29:10.821Z.</description>
+    <description>Daterad produktfeed från Shopify-respons 2026-12-11T01:12:08.218Z.</description>
     <link>https://simedge.se</link>
     <item>
       <g:id>shopify-variant-52700043018568</g:id>
@@ -1424,7 +1424,7 @@
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/800x800TransparentBackground-4.webp?v=1775156982</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/800x800TransparentBackground-2_e0548c6a-fd97-44ff-92ec-218fb54d189c.webp?v=1775156982</g:additional_image_link>
       <g:price>11950.00 SEK</g:price>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Simagic</g:brand>
       <g:item_group_id>shopify-product-9999452537160</g:item_group_id>
@@ -1475,7 +1475,7 @@
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/6_1_85058e88-1c18-47fa-998b-bf14c86dfe77.webp?v=1775467402</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/0_c9e4415d-0f2c-4620-8b06-02a1c69f2e0a.webp?v=1775467402</g:additional_image_link>
       <g:price>6310.00 SEK</g:price>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Simagic</g:brand>
       <g:item_group_id>shopify-product-10001944346952</g:item_group_id>
@@ -8588,7 +8588,7 @@
       <g:link>https://simedge.se/products/simagic-p2000-haptic-bracket?variant=54065303388488</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/simagic-p2000-haptic-bracket-1.webp?v=1789425930</g:image_link>
       <g:price>229.00 SEK</g:price>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Simagic</g:brand>
       <g:item_group_id>shopify-product-10281001189704</g:item_group_id>
