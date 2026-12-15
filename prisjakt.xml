@@ -2,7 +2,7 @@
 <rss xmlns:pj="https://schema.prisjakt.nu/ns/1.0" xmlns:g="http://base.google.com/ns/1.0" version="3.0">
   <channel>
     <title>SimEdge – Prisjakt produktfeed</title>
-    <description>Daterad produktfeed från Shopify-respons 2026-12-14T06:40:10.387Z.</description>
+    <description>Daterad produktfeed från Shopify-respons 2026-12-15T06:49:47.769Z.</description>
     <link>https://simedge.se</link>
     <item>
       <g:id>shopify-variant-52700043018568</g:id>
@@ -2714,6 +2714,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013595369800</g:item_group_id>
       <g:gtin>6973137270490</g:gtin>
+      <g:mpn>RS07</g:mpn>
       <pj:prisjakt_id>12951615</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>1 kg</g:shipping_weight>
@@ -2735,6 +2736,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013595566408</g:item_group_id>
       <g:gtin>6973137270421</g:gtin>
+      <g:mpn>RS31</g:mpn>
       <pj:prisjakt_id>12704900</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>0.7 kg</g:shipping_weight>
@@ -2756,6 +2758,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013595664712</g:item_group_id>
       <g:gtin>6973137270438</g:gtin>
+      <g:mpn>RS032</g:mpn>
       <g:shipping_label>ej_klassificerad</g:shipping_label>
       <g:shipping_weight>1.2 kg</g:shipping_weight>
     </item>
@@ -2776,6 +2779,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013595763016</g:item_group_id>
       <g:gtin>6973137270506</g:gtin>
+      <g:mpn>RS050</g:mpn>
       <pj:prisjakt_id>13646764</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>1 kg</g:shipping_weight>
@@ -2799,6 +2803,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013595795784</g:item_group_id>
       <g:gtin>6973137270254</g:gtin>
+      <g:mpn>RS047</g:mpn>
       <pj:prisjakt_id>11637378</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>2.6 kg</g:shipping_weight>
@@ -2820,6 +2825,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013595959624</g:item_group_id>
       <g:gtin>6973137270445</g:gtin>
+      <g:mpn>RS046</g:mpn>
       <g:shipping_label>ej_klassificerad</g:shipping_label>
       <g:shipping_weight>1 kg</g:shipping_weight>
     </item>
@@ -2839,6 +2845,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013596025160</g:item_group_id>
       <g:gtin>6973137270520</g:gtin>
+      <g:mpn>RS055</g:mpn>
       <pj:prisjakt_id>14035007</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>0.973 kg</g:shipping_weight>
@@ -2860,6 +2867,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013596221768</g:item_group_id>
       <g:gtin>6973137271336</g:gtin>
+      <g:mpn>AS019</g:mpn>
       <pj:prisjakt_id>16041514</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>8 kg</g:shipping_weight>
@@ -2881,6 +2889,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013596451144</g:item_group_id>
       <g:gtin>6973137270681</g:gtin>
+      <g:mpn>AS006</g:mpn>
       <pj:prisjakt_id>14384589</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>1 kg</g:shipping_weight>
@@ -2900,6 +2909,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013596647752</g:item_group_id>
       <g:gtin>6973137270582</g:gtin>
+      <g:mpn>RS067</g:mpn>
       <pj:prisjakt_id>14384585</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>2 kg</g:shipping_weight>
@@ -2920,6 +2930,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013596680520</g:item_group_id>
       <g:gtin>6973137270575</g:gtin>
+      <g:mpn>RS066</g:mpn>
       <pj:prisjakt_id>14384543</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>9 kg</g:shipping_weight>
@@ -2941,6 +2952,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013596713288</g:item_group_id>
       <g:gtin>6973137270643</g:gtin>
+      <g:mpn>AS005</g:mpn>
       <pj:prisjakt_id>14085083</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>0.22 kg</g:shipping_weight>
@@ -2962,6 +2974,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013596811592</g:item_group_id>
       <g:gtin>6973137270605</g:gtin>
+      <g:mpn>AS002</g:mpn>
       <pj:prisjakt_id>14085128</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>2 kg</g:shipping_weight>
@@ -2985,6 +2998,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013597040968</g:item_group_id>
       <g:gtin>6973137270810</g:gtin>
+      <g:mpn>RS080</g:mpn>
       <pj:prisjakt_id>14683852</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>5.92 kg</g:shipping_weight>
@@ -3006,6 +3020,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013597073736</g:item_group_id>
       <g:gtin>6973137270827</g:gtin>
+      <g:mpn>RS081</g:mpn>
       <pj:prisjakt_id>14807874</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>7.5 kg</g:shipping_weight>
@@ -3028,6 +3043,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013597172040</g:item_group_id>
       <g:gtin>6973137270957</g:gtin>
+      <g:mpn>AS017</g:mpn>
       <pj:prisjakt_id>15553205</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>3.35 kg</g:shipping_weight>
@@ -3050,6 +3066,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013597204808</g:item_group_id>
       <g:gtin>6973137270780</g:gtin>
+      <g:mpn>AS011</g:mpn>
       <pj:prisjakt_id>14807912</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>8 kg</g:shipping_weight>
@@ -3074,6 +3091,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013597237576</g:item_group_id>
       <g:gtin>6973137270797</g:gtin>
+      <g:mpn>AS012</g:mpn>
       <pj:prisjakt_id>14814560</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>1.3 kg</g:shipping_weight>
@@ -3095,6 +3113,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013597270344</g:item_group_id>
       <g:gtin>6973137270766</g:gtin>
+      <g:mpn>AS009</g:mpn>
       <pj:prisjakt_id>14814559</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>0.68 kg</g:shipping_weight>
@@ -3122,6 +3141,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013597368648</g:item_group_id>
       <g:gtin>6973137271275</g:gtin>
+      <g:mpn>RS096</g:mpn>
       <pj:prisjakt_id>16442504</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>5 kg</g:shipping_weight>
@@ -3144,6 +3164,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013597565256</g:item_group_id>
       <g:gtin>6973137271282</g:gtin>
+      <g:mpn>RS095</g:mpn>
       <pj:prisjakt_id>16041513</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>3 kg</g:shipping_weight>
@@ -3167,6 +3188,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013597729096</g:item_group_id>
       <g:gtin>6973137271268</g:gtin>
+      <g:mpn>RS097</g:mpn>
       <pj:prisjakt_id>16041519</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>3.96 kg</g:shipping_weight>
@@ -4025,6 +4047,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013602120008</g:item_group_id>
       <g:gtin>6973137270476</g:gtin>
+      <g:mpn>RS039</g:mpn>
       <pj:prisjakt_id>12700655</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>1.8 kg</g:shipping_weight>
@@ -4050,6 +4073,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013602447688</g:item_group_id>
       <g:gtin>6973137270544</g:gtin>
+      <g:mpn>RS059</g:mpn>
       <pj:prisjakt_id>13237014</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>2.5 kg</g:shipping_weight>
@@ -4072,6 +4096,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013602775368</g:item_group_id>
       <g:gtin>6973137270650</g:gtin>
+      <g:mpn>RS070</g:mpn>
       <pj:prisjakt_id>14544973</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>1.95 kg</g:shipping_weight>
@@ -4093,6 +4118,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013602840904</g:item_group_id>
       <g:gtin>6973137270742</g:gtin>
+      <g:mpn>AS008</g:mpn>
       <pj:prisjakt_id>14640465</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>2.1 kg</g:shipping_weight>
@@ -4110,11 +4136,12 @@
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/mBooster-img-4.webp?v=1776546453</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/mBooster-img-1.webp?v=1776546471</g:additional_image_link>
       <g:price>10399.00 SEK</g:price>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013602939208</g:item_group_id>
       <g:gtin>6973137270735</g:gtin>
+      <g:mpn>RS076</g:mpn>
       <pj:prisjakt_id>15241808</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>12 kg</g:shipping_weight>
@@ -4136,6 +4163,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013602971976</g:item_group_id>
       <g:gtin>6973137270704</g:gtin>
+      <g:mpn>RS073</g:mpn>
       <pj:prisjakt_id>14384606</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>1 kg</g:shipping_weight>
@@ -4161,6 +4189,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013603037512</g:item_group_id>
       <g:gtin>6973137270728</g:gtin>
+      <g:mpn>RS075</g:mpn>
       <pj:prisjakt_id>14549184</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>7.3 kg</g:shipping_weight>
@@ -4182,6 +4211,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013603201352</g:item_group_id>
       <g:gtin>6973137270629</g:gtin>
+      <g:mpn>AS004</g:mpn>
       <pj:prisjakt_id>14384583</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>2 kg</g:shipping_weight>
@@ -4203,6 +4233,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013603266888</g:item_group_id>
       <g:gtin>6973137270568</g:gtin>
+      <g:mpn>AS001</g:mpn>
       <pj:prisjakt_id>14085081</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>4.5 kg</g:shipping_weight>
@@ -4225,6 +4256,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013603332424</g:item_group_id>
       <g:gtin>6973137271350</g:gtin>
+      <g:mpn>RS090</g:mpn>
       <pj:prisjakt_id>15513381</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>9 kg</g:shipping_weight>
@@ -4246,6 +4278,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013603397960</g:item_group_id>
       <g:gtin>6973137270803</g:gtin>
+      <g:mpn>RS078</g:mpn>
       <pj:prisjakt_id>14709185</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>2 kg</g:shipping_weight>
@@ -4270,6 +4303,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013603430728</g:item_group_id>
       <g:gtin>6973137270773</g:gtin>
+      <g:mpn>RS079</g:mpn>
       <pj:prisjakt_id>14709196</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>1 kg</g:shipping_weight>
@@ -4291,6 +4325,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013603758408</g:item_group_id>
       <g:gtin>6973137270872</g:gtin>
+      <g:mpn>AS013</g:mpn>
       <pj:prisjakt_id>14814567</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>0.308 kg</g:shipping_weight>
@@ -4312,6 +4347,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013603856712</g:item_group_id>
       <g:gtin>6973137270834</g:gtin>
+      <g:mpn>RS082</g:mpn>
       <pj:prisjakt_id>15452007</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>14 kg</g:shipping_weight>
@@ -4333,6 +4369,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013603889480</g:item_group_id>
       <g:gtin>6973137270926</g:gtin>
+      <g:mpn>AS014</g:mpn>
       <pj:prisjakt_id>15761916</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>3 kg</g:shipping_weight>
@@ -4354,6 +4391,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013603987784</g:item_group_id>
       <g:gtin>6973137271343</g:gtin>
+      <g:mpn>RS091</g:mpn>
       <pj:prisjakt_id>15423663</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>9.1 kg</g:shipping_weight>
@@ -4377,6 +4415,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013604053320</g:item_group_id>
       <g:gtin>6973137271329</g:gtin>
+      <g:mpn>RS093</g:mpn>
       <pj:prisjakt_id>16042036</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>3.9 kg</g:shipping_weight>
@@ -4398,6 +4437,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013604086088</g:item_group_id>
       <g:gtin>6973137271367</g:gtin>
+      <g:mpn>AS018</g:mpn>
       <pj:prisjakt_id>16184003</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>0.9 kg</g:shipping_weight>
@@ -4417,6 +4457,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10013604151624</g:item_group_id>
       <g:gtin>6973137270841</g:gtin>
+      <g:mpn>RS083</g:mpn>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>2 kg</g:shipping_weight>
     </item>
@@ -8470,6 +8511,7 @@
       <g:brand>Moza Racing</g:brand>
       <g:item_group_id>shopify-product-10274674901320</g:item_group_id>
       <g:gtin>6973137271435</g:gtin>
+      <g:mpn>RS101</g:mpn>
       <g:shipping_label>ej_klassificerad</g:shipping_label>
       <g:shipping_weight>8 kg</g:shipping_weight>
     </item>
