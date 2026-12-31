@@ -2,7 +2,7 @@
 <rss xmlns:pj="https://schema.prisjakt.nu/ns/1.0" xmlns:g="http://base.google.com/ns/1.0" version="3.0">
   <channel>
     <title>SimEdge – Prisjakt produktfeed</title>
-    <description>Daterad produktfeed från Shopify-respons 2026-12-19T07:08:25.738Z.</description>
+    <description>Daterad produktfeed från Shopify-respons 2026-12-31T14:53:51.231Z.</description>
     <link>https://simedge.se</link>
     <item>
       <g:id>shopify-variant-52700043018568</g:id>
@@ -1595,7 +1595,7 @@
       <g:title>Simagic Maglink – Direct Connection for Wheel &amp; Base</g:title>
       <g:product_type>Simracing &gt; Rattnav &amp; quick release</g:product_type>
       <g:google_product_category>8008</g:google_product_category>
-      <g:description>SIMAGIC MagLink ger GT Neo, Neo X och andra uttryckligen kompatibla rattar en direkt USB-anslutning till datorn när de används i ett öppet system eller på en tredjepartsbas. Den magnetiska kontakten monteras på rattens QR-platta och kabeln går till PC.MagLink är inte en kabel som krävs mellan en Alpha EVO-bas och en native SIMAGIC-ratt. Zeus-rattar och uppsättningar som behöver extra ström använder i stället MagLink Pro eller MagLink Pro Extend.</g:description>
+      <g:description>SIMAGIC MagLink ger GT Neo, Neo X och andra uttryckligen kompatibla rattar en direkt USB-anslutning till datorn när de används i ett öppet system eller på en tredjepartsbas. Den magnetiska kontakten monteras på rattens QR-platta och kabeln går till PC.För anslutning av en Zeus-ratt via kabel används MagLink Pro. På original-Alpha-baser och M10 kan du även använda Xtend tillsammans med MagLink Pro för att växla mellan flera kompatibla rattar. MagLink Pro Xtend får inte användas med Alpha EVO eller tredjepartsbaser; risk för kortslutningsskada.</g:description>
       <g:link>https://simedge.se/products/simagic-maglink-direct-connection-for-wheel-base?variant=52848345383240</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/Maglink_4.webp?v=1775786223</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/Maglink_5.webp?v=1775786229</g:additional_image_link>
@@ -1676,7 +1676,7 @@
       <g:title>Simagic GT Neo</g:title>
       <g:product_type>Simracing &gt; Rattar</g:product_type>
       <g:google_product_category>543591</g:google_product_category>
-      <g:description>Simagic GT Neo är en lätt 300 mm GT-/formularatt i formsprutad kolfiberförstärkt komposit. Ergonomiska grepp och en vikt på 1 100 g exklusive snabbfäste passar särskilt bra för längre race.Ratten har tio RGB-knappar, två sjuvägsswitchar, fyra vridreglage, två tumreglage och fyra Hall-paddlar. QR50 ingår. MagLink eller MagLink Pro krävs för full USB-funktion på kompatibla tredjepartsbaser.</g:description>
+      <g:description>Simagic GT Neo är en lätt 300 mm GT-/formularatt i formsprutad kolfiberförstärkt komposit. Ergonomiska grepp och en vikt på 1 100 g exklusive snabbfäste passar särskilt bra för längre race.Ratten har tio RGB-knappar, två sjuvägsswitchar, fyra vridreglage, två tumreglage och fyra Hall-paddlar. QR50 ingår. MagLink eller MagLink Pro krävs för full USB-funktion på kompatibla tredjepartsbaser tillsammans med passande mekanisk snabbkoppling. MagLink Pro Xtend får inte användas med Alpha EVO eller tredjepartsbaser; risk för kortslutningsskada.</g:description>
       <g:link>https://simedge.se/products/simagic-gt-neo-steering-wheel?variant=52850638651720</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/1_3.webp?v=1775958869</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/2_3.webp?v=1775958899</g:additional_image_link>
@@ -2335,7 +2335,6 @@
       <g:brand>Sparco</g:brand>
       <g:item_group_id>shopify-product-10005854060872</g:item_group_id>
       <g:gtin>8033280400439</g:gtin>
-      <g:mpn>008016GMRGR</g:mpn>
       <pj:prisjakt_id>5838951</pj:prisjakt_id>
       <g:shipping_label>skrymmande</g:shipping_label>
       <g:shipping_weight>8 kg</g:shipping_weight>
@@ -2434,7 +2433,7 @@
       <g:title>Simagic Motor Shaft Extender 15cm</g:title>
       <g:product_type>Simracing &gt; Rattnav &amp; quick release</g:product_type>
       <g:google_product_category>8008</g:google_product_category>
-      <g:description>SIMAGIC Motor Shaft Extender 15 cm flyttar ratten cirka 140 mm från en kompatibel äldre Alpha-bas. Den monteras mellan basens axel och QR-gränssnittet och innehåller mekaniska delar och intern förlängningskabel.Passar endast äldre Alpha-serien och är uttryckligen inte kompatibel med Alpha EVO.</g:description>
+      <g:description>SIMAGIC Motor Shaft Extender 15 cm flyttar ratten närmare dig och ger mer utrymme mellan ratten och rattbasen. Axeln är 150 mm lång och monteras mellan basens axel och snabbkopplingen. En intern förlängningskabel ingår.Passar endast äldre Alpha-serien och är uttryckligen inte kompatibel med Alpha EVO.</g:description>
       <g:link>https://simedge.se/products/simagic-motor-shaft-extender-15cm?variant=52882990170440</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/1_1_d1b4be83-e9ba-478a-ae89-2ad0159731f1.webp?v=1775904338</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/3_2_3b90797e-842f-453e-b155-41a684f247b4.webp?v=1775904346</g:additional_image_link>
@@ -2454,7 +2453,7 @@
       <g:title>Simagic Motor Shaft Extender 20cm</g:title>
       <g:product_type>Simracing &gt; Rattnav &amp; quick release</g:product_type>
       <g:google_product_category>8008</g:google_product_category>
-      <g:description>SIMAGIC Motor Shaft Extender 20 cm flyttar ratten cirka 190 mm från en kompatibel äldre Alpha-bas. Den monteras mellan basens axel och QR-gränssnittet och innehåller mekaniska delar och intern förlängningskabel.Passar endast äldre Alpha-serien och är uttryckligen inte kompatibel med Alpha EVO.</g:description>
+      <g:description>SIMAGIC Motor Shaft Extender 20 cm flyttar ratten närmare dig och ger mer utrymme mellan ratten och rattbasen. Axeln är 200 mm lång och monteras mellan basens axel och snabbkopplingen. En intern förlängningskabel ingår.Passar endast äldre Alpha-serien och är uttryckligen inte kompatibel med Alpha EVO.</g:description>
       <g:link>https://simedge.se/products/simagic-motor-shaft-extender-20cm?variant=52883028705608</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/1_1_520fa7cb-d836-4e48-a5b5-c07e0c5d3c00.webp?v=1775904781</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/3_2_744bfd64-550e-4566-8e8a-7ecfcc5fe499.webp?v=1775904785</g:additional_image_link>
@@ -3453,7 +3452,7 @@
       <g:title>CONSPIT Quick-Con Adapter (CP114)</g:title>
       <g:product_type>Simracing &gt; Rattnav &amp; quick release</g:product_type>
       <g:google_product_category>8008</g:google_product_category>
-      <g:description>CONSPIT Quick-Con Adapter CP114 omvandlar CONSPIT-rattens 3 × 50,8 mm-fäste till 6 × 70 mm PCD och leder ut elektroniken till en löstagbar USB-spiralkabel.Adaptern används när en kompatibel CONSPIT-ratt monteras på en tredjepartsbas. Den ersätter inte basens mekaniska snabbkoppling; en QR som passar rattbasen och 70 mm PCD behövs fortfarande.</g:description>
+      <g:description>CONSPIT Quick-Con Adapter CP114 ger kompatibla CONSPIT-rattar ett fäste med 6 × 70 mm bultmönster för en separat snabbkoppling. Den löstagbara spiralkabeln ansluter ratten till datorn via USB.Adaptern används när en kompatibel CONSPIT-ratt monteras på en tredjepartsbas. Den ersätter inte basens mekaniska snabbkoppling; en QR som passar rattbasen och 70 mm PCD behövs fortfarande.</g:description>
       <g:link>https://simedge.se/products/conspit-quick-con-adapter-1?variant=52899227107656</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/quick-connect-adapter-conspit-simufy_720x_8bb18d13-faaf-43be-9061-78eea99300dd.webp?v=1776189613</g:image_link>
       <g:price>599.00 SEK</g:price>
@@ -4168,6 +4167,23 @@
       <pj:prisjakt_id>14384606</pj:prisjakt_id>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>1 kg</g:shipping_weight>
+    </item>
+    <item>
+      <g:id>shopify-variant-52899234054472</g:id>
+      <g:title>MOZA CRP2 Performance Kit</g:title>
+      <g:product_type>Simracing &gt; Pedaltillbehör</g:product_type>
+      <g:google_product_category>8008</g:google_product_category>
+      <g:description>MOZA CRP2 Performance Kit är ett uppgraderingskit för bromspedalen i MOZA CRP2. Tio färgkodade fjädrar samt dämpningsblock och aluminiumblock ger upp till 1 764 kombinationer för att anpassa bromskänsla och pedalväg.Fjädrarna ger en mer linjär känsla, medan aluminiumblocket minskar pedalvägen. Kittet monteras i den befintliga CRP2-bromspedalen enligt MOZA:s anvisningar. CRP2-pedaler säljs separat.</g:description>
+      <g:link>https://simedge.se/products/moza-crp2-performance-accessory-kit-10-springs-10-blocks-1764-combinations-2?variant=52899234054472</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/moza-crp2-performance-kit-fjadrar-dampningsblock.jpg?v=1791752927</g:image_link>
+      <g:price>299.00 SEK</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Moza Racing</g:brand>
+      <g:item_group_id>shopify-product-10013603004744</g:item_group_id>
+      <g:gtin>6973137270636</g:gtin>
+      <g:shipping_label>standardpaket</g:shipping_label>
+      <g:shipping_weight>0.28 kg</g:shipping_weight>
     </item>
     <item>
       <g:id>shopify-variant-52899234087240</g:id>
@@ -4975,7 +4991,7 @@
       <g:title>Simagic Zeus Sport Steering Wheel</g:title>
       <g:product_type>Simracing &gt; Rattar</g:product_type>
       <g:google_product_category>543591</g:google_product_category>
-      <g:description>SIMAGIC Zeus Sport är en modular 320 mm allroundratt med åtta RGB-knappar, två sjuvägsswitchar, fyra encoders, 15 varvlampor och Hall-baserad dubbelpaddelmodul.MagicDash 4 är valfritt och ingår inte. Ratten ansluter native till Alpha EVO; äldre Alpha- och tredjepartsbaser kräver MagLink Pro eller MagLink Pro Extend samt en passande mekanisk QR.</g:description>
+      <g:description>SIMAGIC Zeus Sport är en modular 320 mm allroundratt med åtta RGB-knappar, två sjuvägsswitchar, fyra encoders, 15 varvlampor och Hall-baserad dubbelpaddelmodul.MagicDash 4 är valfritt och ingår inte. Ratten ansluter native till Alpha EVO. Äldre original-Alpha-serien och M10: MagLink Pro med passande mekanisk snabbkoppling; Xtend kan användas tillsammans med MagLink Pro på dessa baser. Tredjepartsbaser: MagLink Pro med passande mekanisk snabbkoppling. MagLink Pro Xtend får inte användas med Alpha EVO eller tredjepartsbaser; risk för kortslutningsskada.</g:description>
       <g:link>https://simedge.se/products/simagic-zeus-sport-steering-wheel?variant=53251839099208</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/simagic-zeus-sport-steering-wheel-front.webp?v=1780958849</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/simagic-zeus-sport-steering-wheel-front-no-display.webp?v=1780958880</g:additional_image_link>
@@ -4998,7 +5014,7 @@
       <g:title>Simagic Zeus GT Steering Wheel</g:title>
       <g:product_type>Simracing &gt; Rattar</g:product_type>
       <g:google_product_category>543591</g:google_product_category>
-      <g:description>SIMAGIC Zeus GT är en modulär 300 mm GT-ratt för simracing med tio RGB-knappar, två sjuvägsswitchar, tre encoders, 15 varvlampor och en Hall-baserad dubbelpaddelmodul.Det bredare GT-formatet passar förare som vill ha en naturlig körställning och tydlig åtkomst till de viktigaste reglagen under längre race. MagicDash 4 är ett valfritt magnetiskt tillbehör och ingår inte.Ratten ansluter direkt till Alpha EVO. Äldre Alpha- och tredjepartsbaser kräver MagLink Pro eller MagLink Pro Extend samt en passande mekanisk quick release.Vill du jämföra GT-formatet med Formula och rund ratt? Läs vår guide till att välja simracing-ratt.</g:description>
+      <g:description>SIMAGIC Zeus GT är en modulär 300 mm GT-ratt för simracing med tio RGB-knappar, två sjuvägsswitchar, tre encoders, 15 varvlampor och en Hall-baserad dubbelpaddelmodul.Det bredare GT-formatet passar förare som vill ha en naturlig körställning och tydlig åtkomst till de viktigaste reglagen under längre race. MagicDash 4 är ett valfritt magnetiskt tillbehör och ingår inte.Ratten ansluter direkt till Alpha EVO. Äldre original-Alpha-serien och M10: MagLink Pro med passande mekanisk snabbkoppling; Xtend kan användas tillsammans med MagLink Pro på dessa baser. Tredjepartsbaser: MagLink Pro med passande mekanisk snabbkoppling. MagLink Pro Xtend får inte användas med Alpha EVO eller tredjepartsbaser; risk för kortslutningsskada.Vill du jämföra GT-formatet med Formula och rund ratt? Läs vår guide till att välja simracing-ratt.</g:description>
       <g:link>https://simedge.se/products/simagic-zeus-gt-steering-wheel?variant=53251989209416</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/ZGT-300MC-_Leather_image.webp?v=1784560224</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/ZGT_MagicDash4_800x800_TransparentWebPtech.webp?v=1785501228</g:additional_image_link>
@@ -5022,7 +5038,7 @@
       <g:title>Simagic Zeus Formula Steering Wheel</g:title>
       <g:product_type>Simracing &gt; Rattar</g:product_type>
       <g:google_product_category>543591</g:google_product_category>
-      <g:description>SIMAGIC Zeus Formula är en modulär 280 mm simracing-ratt för Formula-körning. Fronten i 5 mm kolfiber och den CNC-bearbetade aluminiumkonstruktionen kombineras med 16 RGB-knappar, två sjuvägsswitchar, åtta encoders och en Hall-baserad dubbelpaddelmodul.Reglagen ger gott om utrymme för funktioner som bromsbalans, differential, traction control och menyer utan att du behöver släppa greppet. MagicDash 4 är ett valfritt magnetiskt tillbehör och ingår inte.Ratten ansluter direkt till Alpha EVO. Äldre Alpha- och tredjepartsbaser kräver MagLink Pro eller MagLink Pro Extend samt en passande mekanisk quick release.Är Formula-formatet rätt för dig? Läs vår guide till Formula-, GT- och runda simracing-rattar.</g:description>
+      <g:description>SIMAGIC Zeus Formula är en modulär 280 mm simracing-ratt för Formula-körning. Fronten i 5 mm kolfiber och den CNC-bearbetade aluminiumkonstruktionen kombineras med 16 RGB-knappar, två sjuvägsswitchar, åtta encoders och en Hall-baserad dubbelpaddelmodul.Reglagen ger gott om utrymme för funktioner som bromsbalans, differential, traction control och menyer utan att du behöver släppa greppet. MagicDash 4 är ett valfritt magnetiskt tillbehör och ingår inte.Ratten ansluter direkt till Alpha EVO. Äldre original-Alpha-serien och M10: MagLink Pro med passande mekanisk snabbkoppling; Xtend kan användas tillsammans med MagLink Pro på dessa baser. Tredjepartsbaser: MagLink Pro med passande mekanisk snabbkoppling. MagLink Pro Xtend får inte användas med Alpha EVO eller tredjepartsbaser; risk för kortslutningsskada.Är Formula-formatet rätt för dig? Läs vår guide till Formula-, GT- och runda simracing-rattar.</g:description>
       <g:link>https://simedge.se/products/simagic-zeus-formula-steering-wheel?variant=53252268720456</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/ZF_MagicDash4_800x800_TransparentPNG.webp?v=1783938935</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/simagic-zeus-formula-steering-wheel-angle-display_webp.webp?v=1780969530</g:additional_image_link>
@@ -5115,7 +5131,7 @@
       <g:title>Simagic MagLink Pro</g:title>
       <g:product_type>Simracing &gt; Rattnav &amp; quick release</g:product_type>
       <g:google_product_category>8008</g:google_product_category>
-      <g:description>Simagic MagLink Pro ger en stabil kabelanslutning mellan kompatibla Simagic-rattar och PC. Den ersätter rattens bakplatta med en magnetkontakt och kan driva både ratt och MagicDash 4.MagLink Pro stöder Zeus-serien, Neo X och GT Neo samt 50 och 70 mm monteringsstandard. Den används på Alpha-, Alpha EVO- och kompatibla tredjepartsbaser när en kabelanslutning önskas.</g:description>
+      <g:description>Simagic MagLink Pro ger en stabil kabelanslutning mellan kompatibla Simagic-rattar och PC. Den ersätter rattens bakplatta med en magnetkontakt och kan driva både ratt och MagicDash 4.MagLink Pro stöder Zeus-serien, Neo X och GT Neo samt 50 och 70 mm monteringsstandard. Den används på Alpha-, Alpha EVO- och kompatibla tredjepartsbaser när en kabelanslutning önskas.Observera: MagLink Pro Xtend får inte användas med Alpha EVO eller tredjepartsbaser; risk för kortslutningsskada.</g:description>
       <g:link>https://simedge.se/products/simagic-maglink-pro?variant=53256786280776</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/Maglink_Pro-800x800_Transparent_PNG_1.webp?v=1781021230</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/simagic-maglink-pro-installed.webp?v=1781021396</g:additional_image_link>
@@ -5135,7 +5151,7 @@
       <g:title>Simagic MagLink Pro Extend</g:title>
       <g:product_type>Simracing &gt; Rattnav &amp; quick release</g:product_type>
       <g:google_product_category>8008</g:google_product_category>
-      <g:description>Simagic MagLink Pro Xtend är en förlängningsadapter för äldre Alpha-serien och M10. Den ger mekaniskt utrymme och kabelanslutning för Zeus-serien samt USB-läge för Neo X och GT Neo.Huvudkroppen är CNC-bearbetad, smidd aluminium och använder Simagics snabbkoppling. SimPro Manager och SimHub stöds.</g:description>
+      <g:description>Simagic MagLink Pro Xtend är en förlängningsadapter för äldre Alpha-serien och M10. Den ger mekaniskt utrymme och kabelanslutning för Zeus-serien samt USB-läge för Neo X och GT Neo.Viktigt: MagLink Pro Xtend får inte användas med Alpha EVO eller tredjepartsbaser; risk för kortslutningsskada.Huvudkroppen är CNC-bearbetad, smidd aluminium och använder Simagics snabbkoppling. SimPro Manager och SimHub stöds.</g:description>
       <g:link>https://simedge.se/products/simagic-maglink-pro-extend?variant=53257130246472</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/Maglink_Pro_Xtend-800x800_Transparent_PNG_3.webp?v=1781027741</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/Maglink_Pro_Xtend-800x800_Transparent_PNG_4.webp?v=1781027741</g:additional_image_link>
@@ -5157,7 +5173,7 @@
       <g:title>Simagic 3-Paddle Shifter Module</g:title>
       <g:product_type>Simracing &gt; Växelspakar</g:product_type>
       <g:google_product_category>543591</g:google_product_category>
-      <g:description>Simagic 3-Paddle Shifter Module ger tre individuellt programmerbara paddlar per sida för växling, koppling, DRS och andra funktioner. Kontaktlösa Hall-sensorer ger exakt aktivering utan mekaniskt slitage.Paddelavstånd och räckvidd kan justeras. Modulen stöds av Zeus-serien. Stöd för Neo X och GT Neo är aviserat men ska inte förutsättas förrän Simagic markerar det som lanserat.</g:description>
+      <g:description>Simagic 3-Paddle Shifter Module ger tre individuellt programmerbara paddlar per sida för växling, koppling, DRS och andra funktioner. Kontaktlösa Hall-sensorer ger exakt aktivering utan mekaniskt slitage.Du kan justera avståndet mellan paddlarna och hur långt du behöver sträcka fingrarna. Modulen passar SIMAGIC Zeus-serien, GT Neo och Neo X Hub. För GT Neo och Neo X Hub rekommenderar vi att du uppdaterar rattens firmware via SimPro Manager innan du börjar använda paddlarna.</g:description>
       <g:link>https://simedge.se/products/simagic-3-paddle-shifter-module?variant=53257477488968</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/3-Paddle_Shifter_Module-800x800_Transparent_PNG_1.webp?v=1781037310</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/3-Paddle_Shifter_Module-800x800_Transparent_PNG_2.webp?v=1781037310</g:additional_image_link>
@@ -5179,7 +5195,7 @@
       <g:title>Simagic Push-Pull Paddle Shifter Module</g:title>
       <g:product_type>Simracing &gt; Växelspakar</g:product_type>
       <g:google_product_category>543591</g:google_product_category>
-      <g:description>Simagic Push-Pull Paddle Shifter Module ger upp- och nedväxling från vardera sidan genom både tryck och drag. Kontaktlösa Hall-sensorer och ett CNC-bearbetat aluminiumhus ger exakt och tålig funktion.Paddelavstånd och räckvidd är justerbara. Modulen stöds av Zeus-serien. Stöd för Neo X och GT Neo är aviserat men ska inte förutsättas förrän Simagic markerar det som lanserat.</g:description>
+      <g:description>Simagic Push-Pull Paddle Shifter Module ger upp- och nedväxling från vardera sidan genom både tryck och drag. Kontaktlösa Hall-sensorer och ett CNC-bearbetat aluminiumhus ger exakt och tålig funktion.Du kan justera avståndet mellan paddlarna och hur långt du behöver sträcka fingrarna. Modulen passar SIMAGIC Zeus-serien, GT Neo och Neo X Hub. För GT Neo och Neo X Hub rekommenderar vi att du uppdaterar rattens firmware via SimPro Manager innan du börjar använda paddlarna.</g:description>
       <g:link>https://simedge.se/products/simagic-push-pull-paddle-shifter-module?variant=53257652896072</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/Push-Pull_Paddle_Shifters-800x800_Transparent_PNG_2.webp?v=1781040316</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/Push-Pull_Paddle_Shifters-800x800_Transparent_PNG_1.webp?v=1781039478</g:additional_image_link>
@@ -5730,7 +5746,7 @@
       <g:title>GSI Artemis – Blackout / Preset (UV Printed)</g:title>
       <g:product_type>Simracing &gt; Rattar</g:product_type>
       <g:google_product_category>543591</g:google_product_category>
-      <g:description>GSI Artemis är en 290 mm premiumratt för simracing. Den väger 1,3 kg och kombinerar en 4,3-tums display skyddad av Gorilla Glass med 23 telemetri-LED, sex tumenkodrar och tre lägesväljare.Alla sex kullagrade paddlar ingår: växlingspaddlar, kopplingspaddlar och två övre extrapaddlar. CEMS V4 använder Hall-sensorer, N52-magneter och kullager. Artemis kan användas med simOS eller SimHub och har en utbytbar 70 mm adapterplatta samt integrerad USB-C-genomföring. Rätt quick release för rattbasen behövs separat.Förbeställning: GSI planerar att börja leverera Artemis i oktober.</g:description>
+      <g:description>GSI Artemis är en 290 mm premiumratt för simracing. Den väger 1,3 kg och kombinerar en 4,3-tums display skyddad av Gorilla Glass med 23 telemetri-LED, sex tumenkodrar och tre lägesväljare.Alla sex kullagrade paddlar ingår: växlingspaddlar, kopplingspaddlar och två övre extrapaddlar. CEMS V4 använder Hall-sensorer, N52-magneter och kullager. Artemis kan användas med simOS eller SimHub och har en utbytbar 70 mm adapterplatta samt integrerad USB-C-genomföring. Rätt quick release för rattbasen behövs separat.</g:description>
       <g:link>https://simedge.se/products/gsi-artemis?variant=53945409306952</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/artemis-blackout-front-tilt.png?v=1788227168</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/artemis-spectrum-front-tilt.png?v=1788227168</g:additional_image_link>
@@ -5755,7 +5771,7 @@
       <g:title>GSI Artemis – Blackout / Hybrid (UV + Labels)</g:title>
       <g:product_type>Simracing &gt; Rattar</g:product_type>
       <g:google_product_category>543591</g:google_product_category>
-      <g:description>GSI Artemis är en 290 mm premiumratt för simracing. Den väger 1,3 kg och kombinerar en 4,3-tums display skyddad av Gorilla Glass med 23 telemetri-LED, sex tumenkodrar och tre lägesväljare.Alla sex kullagrade paddlar ingår: växlingspaddlar, kopplingspaddlar och två övre extrapaddlar. CEMS V4 använder Hall-sensorer, N52-magneter och kullager. Artemis kan användas med simOS eller SimHub och har en utbytbar 70 mm adapterplatta samt integrerad USB-C-genomföring. Rätt quick release för rattbasen behövs separat.Förbeställning: GSI planerar att börja leverera Artemis i oktober.</g:description>
+      <g:description>GSI Artemis är en 290 mm premiumratt för simracing. Den väger 1,3 kg och kombinerar en 4,3-tums display skyddad av Gorilla Glass med 23 telemetri-LED, sex tumenkodrar och tre lägesväljare.Alla sex kullagrade paddlar ingår: växlingspaddlar, kopplingspaddlar och två övre extrapaddlar. CEMS V4 använder Hall-sensorer, N52-magneter och kullager. Artemis kan användas med simOS eller SimHub och har en utbytbar 70 mm adapterplatta samt integrerad USB-C-genomföring. Rätt quick release för rattbasen behövs separat.</g:description>
       <g:link>https://simedge.se/products/gsi-artemis?variant=53945409339720</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/artemis-blackout-front-tilt.png?v=1788227168</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/artemis-spectrum-front-tilt.png?v=1788227168</g:additional_image_link>
@@ -5780,7 +5796,7 @@
       <g:title>GSI Artemis – Blackout / Custom (Labels)</g:title>
       <g:product_type>Simracing &gt; Rattar</g:product_type>
       <g:google_product_category>543591</g:google_product_category>
-      <g:description>GSI Artemis är en 290 mm premiumratt för simracing. Den väger 1,3 kg och kombinerar en 4,3-tums display skyddad av Gorilla Glass med 23 telemetri-LED, sex tumenkodrar och tre lägesväljare.Alla sex kullagrade paddlar ingår: växlingspaddlar, kopplingspaddlar och två övre extrapaddlar. CEMS V4 använder Hall-sensorer, N52-magneter och kullager. Artemis kan användas med simOS eller SimHub och har en utbytbar 70 mm adapterplatta samt integrerad USB-C-genomföring. Rätt quick release för rattbasen behövs separat.Förbeställning: GSI planerar att börja leverera Artemis i oktober.</g:description>
+      <g:description>GSI Artemis är en 290 mm premiumratt för simracing. Den väger 1,3 kg och kombinerar en 4,3-tums display skyddad av Gorilla Glass med 23 telemetri-LED, sex tumenkodrar och tre lägesväljare.Alla sex kullagrade paddlar ingår: växlingspaddlar, kopplingspaddlar och två övre extrapaddlar. CEMS V4 använder Hall-sensorer, N52-magneter och kullager. Artemis kan användas med simOS eller SimHub och har en utbytbar 70 mm adapterplatta samt integrerad USB-C-genomföring. Rätt quick release för rattbasen behövs separat.</g:description>
       <g:link>https://simedge.se/products/gsi-artemis?variant=53945409372488</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/artemis-blackout-front-tilt.png?v=1788227168</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/artemis-spectrum-front-tilt.png?v=1788227168</g:additional_image_link>
@@ -5805,7 +5821,7 @@
       <g:title>GSI Artemis – Spectrum / Preset (UV Printed)</g:title>
       <g:product_type>Simracing &gt; Rattar</g:product_type>
       <g:google_product_category>543591</g:google_product_category>
-      <g:description>GSI Artemis är en 290 mm premiumratt för simracing. Den väger 1,3 kg och kombinerar en 4,3-tums display skyddad av Gorilla Glass med 23 telemetri-LED, sex tumenkodrar och tre lägesväljare.Alla sex kullagrade paddlar ingår: växlingspaddlar, kopplingspaddlar och två övre extrapaddlar. CEMS V4 använder Hall-sensorer, N52-magneter och kullager. Artemis kan användas med simOS eller SimHub och har en utbytbar 70 mm adapterplatta samt integrerad USB-C-genomföring. Rätt quick release för rattbasen behövs separat.Förbeställning: GSI planerar att börja leverera Artemis i oktober.</g:description>
+      <g:description>GSI Artemis är en 290 mm premiumratt för simracing. Den väger 1,3 kg och kombinerar en 4,3-tums display skyddad av Gorilla Glass med 23 telemetri-LED, sex tumenkodrar och tre lägesväljare.Alla sex kullagrade paddlar ingår: växlingspaddlar, kopplingspaddlar och två övre extrapaddlar. CEMS V4 använder Hall-sensorer, N52-magneter och kullager. Artemis kan användas med simOS eller SimHub och har en utbytbar 70 mm adapterplatta samt integrerad USB-C-genomföring. Rätt quick release för rattbasen behövs separat.</g:description>
       <g:link>https://simedge.se/products/gsi-artemis?variant=53945409405256</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/artemis-spectrum-front-tilt.png?v=1788227168</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/artemis-blackout-front-tilt.png?v=1788227168</g:additional_image_link>
@@ -5830,7 +5846,7 @@
       <g:title>GSI Artemis – Spectrum / Hybrid (UV + Labels)</g:title>
       <g:product_type>Simracing &gt; Rattar</g:product_type>
       <g:google_product_category>543591</g:google_product_category>
-      <g:description>GSI Artemis är en 290 mm premiumratt för simracing. Den väger 1,3 kg och kombinerar en 4,3-tums display skyddad av Gorilla Glass med 23 telemetri-LED, sex tumenkodrar och tre lägesväljare.Alla sex kullagrade paddlar ingår: växlingspaddlar, kopplingspaddlar och två övre extrapaddlar. CEMS V4 använder Hall-sensorer, N52-magneter och kullager. Artemis kan användas med simOS eller SimHub och har en utbytbar 70 mm adapterplatta samt integrerad USB-C-genomföring. Rätt quick release för rattbasen behövs separat.Förbeställning: GSI planerar att börja leverera Artemis i oktober.</g:description>
+      <g:description>GSI Artemis är en 290 mm premiumratt för simracing. Den väger 1,3 kg och kombinerar en 4,3-tums display skyddad av Gorilla Glass med 23 telemetri-LED, sex tumenkodrar och tre lägesväljare.Alla sex kullagrade paddlar ingår: växlingspaddlar, kopplingspaddlar och två övre extrapaddlar. CEMS V4 använder Hall-sensorer, N52-magneter och kullager. Artemis kan användas med simOS eller SimHub och har en utbytbar 70 mm adapterplatta samt integrerad USB-C-genomföring. Rätt quick release för rattbasen behövs separat.</g:description>
       <g:link>https://simedge.se/products/gsi-artemis?variant=53945409438024</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/artemis-spectrum-front-tilt.png?v=1788227168</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/artemis-blackout-front-tilt.png?v=1788227168</g:additional_image_link>
@@ -5855,7 +5871,7 @@
       <g:title>GSI Artemis – Spectrum / Custom (Labels)</g:title>
       <g:product_type>Simracing &gt; Rattar</g:product_type>
       <g:google_product_category>543591</g:google_product_category>
-      <g:description>GSI Artemis är en 290 mm premiumratt för simracing. Den väger 1,3 kg och kombinerar en 4,3-tums display skyddad av Gorilla Glass med 23 telemetri-LED, sex tumenkodrar och tre lägesväljare.Alla sex kullagrade paddlar ingår: växlingspaddlar, kopplingspaddlar och två övre extrapaddlar. CEMS V4 använder Hall-sensorer, N52-magneter och kullager. Artemis kan användas med simOS eller SimHub och har en utbytbar 70 mm adapterplatta samt integrerad USB-C-genomföring. Rätt quick release för rattbasen behövs separat.Förbeställning: GSI planerar att börja leverera Artemis i oktober.</g:description>
+      <g:description>GSI Artemis är en 290 mm premiumratt för simracing. Den väger 1,3 kg och kombinerar en 4,3-tums display skyddad av Gorilla Glass med 23 telemetri-LED, sex tumenkodrar och tre lägesväljare.Alla sex kullagrade paddlar ingår: växlingspaddlar, kopplingspaddlar och två övre extrapaddlar. CEMS V4 använder Hall-sensorer, N52-magneter och kullager. Artemis kan användas med simOS eller SimHub och har en utbytbar 70 mm adapterplatta samt integrerad USB-C-genomföring. Rätt quick release för rattbasen behövs separat.</g:description>
       <g:link>https://simedge.se/products/gsi-artemis?variant=53945409470792</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/artemis-spectrum-front-tilt.png?v=1788227168</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/artemis-blackout-front-tilt.png?v=1788227168</g:additional_image_link>
@@ -8688,7 +8704,7 @@
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/simagic-p2000-haptic-control-box-p2000-hcb-2.webp?v=1789425931</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/simagic-p2000-haptic-control-box-p2000-hcb-3.webp?v=1789425931</g:additional_image_link>
       <g:price>429.00 SEK</g:price>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Simagic</g:brand>
       <g:item_group_id>shopify-product-10281001320776</g:item_group_id>
@@ -8936,6 +8952,48 @@
       <g:gtin>6975472772394</g:gtin>
       <g:shipping_label>standardpaket</g:shipping_label>
       <g:shipping_weight>2.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <g:id>shopify-variant-55462097617224</g:id>
+      <g:title>GSI X-29 Plus+ – 2 paddlar – växling</g:title>
+      <g:product_type>Simracing &gt; Rattar</g:product_type>
+      <g:google_product_category>543591</g:google_product_category>
+      <g:description>GSI X-29 Plus+ är en 290 mm simracingratt med upp till 58 styrfunktioner. Välj två växlingspaddlar eller fyra paddlar med dubbelkoppling.Flytta bromsbalansen inför en hård inbromsning och justera antispinn på väg ut ur kurvan. Med UltraLink kan du ge mittreglaget upp till åtta lägen och växla mellan dem direkt på ratten. De två tumreglagen sitter intill silikongreppen.LED-listen kan visa växlingspunkter, flaggor och när ABS eller antispinn griper in. Anpassa ljuset i simOS eller använd GSI Companion i SimHub.Båda utförandena har magnetiska CEMS V4-växlingspaddlar. Väljer du två paddlar kan du eftermontera HSE V4-kopplingspaddlar utan att öppna ratten.</g:description>
+      <g:link>https://simedge.se/products/gsi-x-29-plus?variant=55462097617224</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/gsi-x-29-plus-simracingratt-steering-wheel-front.webp?v=1797772716</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/gsi-x-29-plus-snett-framifran-angled-view.webp?v=1797772716</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/gsi-x-29-plus-baksida-paddlar-rear-paddles.webp?v=1797772715</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/gsi-x-29-plus-sidovy-side-profile.webp?v=1797772715</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/gsi-x-29-plus-ovanifran-top-view.webp?v=1797772715</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/gsi-x-29-plus-undersida-bottom-view.webp?v=1797772715</g:additional_image_link>
+      <g:price>10295.00 SEK</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Gomez Sim Industries</g:brand>
+      <g:item_group_id>shopify-product-11001449054536</g:item_group_id>
+      <g:shipping_label>standardpaket</g:shipping_label>
+      <g:shipping_weight>2 kg</g:shipping_weight>
+    </item>
+    <item>
+      <g:id>shopify-variant-55462097649992</g:id>
+      <g:title>GSI X-29 Plus+ – 4 paddlar – växling och dubbelkoppling</g:title>
+      <g:product_type>Simracing &gt; Rattar</g:product_type>
+      <g:google_product_category>543591</g:google_product_category>
+      <g:description>GSI X-29 Plus+ är en 290 mm simracingratt med upp till 58 styrfunktioner. Välj två växlingspaddlar eller fyra paddlar med dubbelkoppling.Flytta bromsbalansen inför en hård inbromsning och justera antispinn på väg ut ur kurvan. Med UltraLink kan du ge mittreglaget upp till åtta lägen och växla mellan dem direkt på ratten. De två tumreglagen sitter intill silikongreppen.LED-listen kan visa växlingspunkter, flaggor och när ABS eller antispinn griper in. Anpassa ljuset i simOS eller använd GSI Companion i SimHub.Båda utförandena har magnetiska CEMS V4-växlingspaddlar. Väljer du två paddlar kan du eftermontera HSE V4-kopplingspaddlar utan att öppna ratten.</g:description>
+      <g:link>https://simedge.se/products/gsi-x-29-plus?variant=55462097649992</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/gsi-x-29-plus-simracingratt-steering-wheel-front.webp?v=1797772716</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/gsi-x-29-plus-snett-framifran-angled-view.webp?v=1797772716</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/gsi-x-29-plus-baksida-paddlar-rear-paddles.webp?v=1797772715</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/gsi-x-29-plus-sidovy-side-profile.webp?v=1797772715</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/gsi-x-29-plus-ovanifran-top-view.webp?v=1797772715</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0956/5405/2168/files/gsi-x-29-plus-undersida-bottom-view.webp?v=1797772715</g:additional_image_link>
+      <g:price>12995.00 SEK</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Gomez Sim Industries</g:brand>
+      <g:item_group_id>shopify-product-11001449054536</g:item_group_id>
+      <g:shipping_label>standardpaket</g:shipping_label>
+      <g:shipping_weight>2 kg</g:shipping_weight>
     </item>
   </channel>
 </rss>
